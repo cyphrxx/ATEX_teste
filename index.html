@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curso Gratuito - Limpeza e Manutencao de Computadores</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <button class="sidebar-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#inicio" aria-label="Ir para o inicio">
+        <span class="brand-mark">FM</span>
+        <span>
+          <strong>Falha na Matrix</strong>
+          <small>Curso gratuito</small>
+        </span>
+      </a>
+
+      <div class="student-card">
+        <span>Aluno</span>
+        <strong id="navStudentName">Visitante</strong>
+        <div class="progress-track" aria-label="Progresso do curso">
+          <span id="progressBar"></span>
+        </div>
+        <small id="progressText">0 de 5 etapas concluidas</small>
+      </div>
+
+      <nav class="side-nav" aria-label="Menu principal">
+        <a href="#inicio" data-nav-link>Inicio</a>
+        <a href="#unidade-1" data-module-link="1" data-nav-link>
+          <span>Unidade 1</span>
+          <small>Introducao e seguranca</small>
+        </a>
+        <a href="#unidade-2" data-module-link="2" data-nav-link>
+          <span>Unidade 2</span>
+          <small>Limpeza externa</small>
+        </a>
+        <a href="#unidade-3" data-module-link="3" data-nav-link>
+          <span>Unidade 3</span>
+          <small>Limpeza interna</small>
+        </a>
+        <a href="#unidade-4" data-module-link="4" data-nav-link>
+          <span>Unidade 4</span>
+          <small>Manutencao preventiva</small>
+        </a>
+        <a href="#unidade-5" data-module-link="5" data-nav-link>
+          <span>Unidade 5</span>
+          <small>Avaliacao final</small>
+        </a>
+        <a href="#certificado" data-nav-link>Certificado</a>
+      </nav>
+
+      <p class="sidebar-note" id="sidebarNote">
+        Conclua a atividade de cada unidade para liberar a proxima.
+      </p>
+    </aside>
+
+    <main class="content">
+      <section class="hero section" id="inicio">
+        <div class="hero-copy">
+          <p class="eyebrow">Curso gratuito | Trilha pratica</p>
+          <h1>
+            <span>Limpeza e</span>
+            <span>Manutencao de</span>
+            <span>Computadores</span>
+          </h1>
+          <p>
+            Aprenda cuidados basicos para limpar, proteger e manter computadores funcionando melhor.
+            O curso tem unidades curtas, atividades simples e uma avaliacao final.
+          </p>
+
+          <div class="hero-stats" aria-label="Informacoes do curso">
+            <span><strong>5</strong> unidades</span>
+            <span><strong>4</strong> atividades</span>
+            <span><strong>1</strong> certificado</span>
+          </div>
+
+          <form class="name-card" id="nameForm">
+            <label for="studentName">Digite seu nome para comecar</label>
+            <div class="name-row">
+              <input id="studentName" name="studentName" type="text" maxlength="60" placeholder="Seu nome completo">
+              <button type="submit">Salvar nome</button>
+            </div>
+            <small id="nameHelp">Seu nome vai aparecer no menu e no certificado.</small>
+          </form>
+        </div>
+
+        <div class="hero-visual" aria-label="Painel visual do curso">
+          <div class="lab-card">
+            <div class="lab-topline">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="lab-screen">
+              <div class="scan-ring"></div>
+              <div class="system-lines">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+            <div class="lab-status">
+              <span>Seguranca</span>
+              <span>Limpeza</span>
+              <span>Prevencao</span>
+            </div>
+          </div>
+          <div class="tool-dock">
+            <span class="tool-icon screwdriver"></span>
+            <span class="tool-icon brush"></span>
+            <span class="tool-icon chip"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="course-map section">
+        <div>
+          <p class="eyebrow">Roteiro do curso</p>
+          <h2>Avance uma unidade por vez</h2>
+          <p>As unidades seguintes ficam bloqueadas ate voce concluir a atividade da unidade anterior.</p>
+        </div>
+        <div class="map-grid">
+          <a href="#unidade-1" data-module-link="1">
+            <strong>1. Introducao e seguranca</strong>
+            <span class="status-badge">Liberado</span>
+          </a>
+          <a href="#unidade-2" data-module-link="2">
+            <strong>2. Limpeza externa</strong>
+            <span class="status-badge">Bloqueado</span>
+          </a>
+          <a href="#unidade-3" data-module-link="3">
+            <strong>3. Limpeza interna</strong>
+            <span class="status-badge">Bloqueado</span>
+          </a>
+          <a href="#unidade-4" data-module-link="4">
+            <strong>4. Manutencao preventiva</strong>
+            <span class="status-badge">Bloqueado</span>
+          </a>
+          <a href="#unidade-5" data-module-link="5">
+            <strong>5. Avaliacao final</strong>
+            <span class="status-badge">Bloqueado</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="unit section" id="unidade-1" data-module="1">
+        <div class="lock-message" aria-live="polite"></div>
+        <div class="unit-heading">
+          <div>
+            <span class="unit-number">UNIDADE 1</span>
+            <h2>Introducao e seguranca</h2>
+          </div>
+          <span class="unit-time">Leitura curta</span>
+        </div>
+
+        <div class="learning-layout">
+          <article>
+            <h3>O que voce vai aprender</h3>
+            <p>
+              Antes de limpar qualquer computador, e importante entender os riscos.
+              Poeira, umidade, energia eletrica e descuido podem causar danos nas pecas.
+            </p>
+            <ul>
+              <li>Desligue o computador e remova da tomada antes de limpar.</li>
+              <li>Evite produtos liquidos diretamente nas pecas.</li>
+              <li>Use pano seco ou levemente umedecido somente na parte externa.</li>
+              <li>Toque em uma parte metalica aterrada ou use pulseira antiestatica antes de mexer internamente.</li>
+            </ul>
+          </article>
+
+          <aside class="video-slot">
+            <span>Espaco para videoaula</span>
+            <p>Futuramente, cole aqui um video da web sobre seguranca na limpeza.</p>
+          </aside>
+        </div>
+
+        <form class="activity" data-unit="1">
+          <h3>Atividade final da unidade</h3>
+          <p>Antes de abrir o gabinete, qual deve ser a primeira atitude?</p>
+          <label><input type="radio" name="u1" value="wrong"> Passar pano molhado no computador ligado.</label>
+          <label><input type="radio" name="u1" value="correct"> Desligar o computador e retirar da tomada.</label>
+          <label><input type="radio" name="u1" value="wrong"> Borrifar produto de limpeza nas entradas USB.</label>
+          <button type="submit">Concluir atividade</button>
+          <strong class="feedback" aria-live="polite"></strong>
+        </form>
+      </section>
+
+      <section class="unit section" id="unidade-2" data-module="2">
+        <div class="lock-message" aria-live="polite"></div>
+        <div class="unit-heading">
+          <div>
+            <span class="unit-number">UNIDADE 2</span>
+            <h2>Limpeza externa</h2>
+          </div>
+          <span class="unit-time">Leitura curta</span>
+        </div>
+
+        <div class="learning-layout">
+          <article>
+            <h3>Cuidados na parte externa</h3>
+            <p>
+              A limpeza externa ajuda a conservar teclado, mouse, monitor e gabinete.
+              O ideal e usar materiais simples e evitar excesso de agua.
+            </p>
+            <ul>
+              <li>Use pano de microfibra para monitor e gabinete.</li>
+              <li>Use pincel macio para remover poeira entre teclas e entradas.</li>
+              <li>Para telas, prefira produto proprio ou pano levemente umedecido.</li>
+              <li>Nunca force conectores, teclas ou partes frageis.</li>
+            </ul>
+          </article>
+
+          <aside class="video-slot">
+            <span>Espaco para videoaula</span>
+            <p>Futuramente, cole aqui um video mostrando limpeza de teclado, mouse e monitor.</p>
+          </aside>
+        </div>
+
+        <form class="activity" data-unit="2">
+          <h3>Atividade final da unidade</h3>
+          <p>Qual material e mais indicado para limpar uma tela?</p>
+          <label><input type="radio" name="u2" value="correct"> Pano de microfibra, com pouco produto adequado se necessario.</label>
+          <label><input type="radio" name="u2" value="wrong"> Esponja de aco.</label>
+          <label><input type="radio" name="u2" value="wrong"> Agua jogada diretamente na tela.</label>
+          <button type="submit">Concluir atividade</button>
+          <strong class="feedback" aria-live="polite"></strong>
+        </form>
+      </section>
+
+      <section class="unit section" id="unidade-3" data-module="3">
+        <div class="lock-message" aria-live="polite"></div>
+        <div class="unit-heading">
+          <div>
+            <span class="unit-number">UNIDADE 3</span>
+            <h2>Limpeza interna</h2>
+          </div>
+          <span class="unit-time">Leitura curta</span>
+        </div>
+
+        <div class="learning-layout">
+          <article>
+            <h3>Limpeza dentro do gabinete</h3>
+            <p>
+              A limpeza interna deve ser feita com calma. A poeira acumulada pode aumentar a temperatura
+              e prejudicar ventoinhas, placa-mae, fonte e outros componentes.
+            </p>
+            <ul>
+              <li>Abra o gabinete com o computador desligado e fora da tomada.</li>
+              <li>Use pincel antiestatico ou pincel macio seco para remover poeira leve.</li>
+              <li>Segure as ventoinhas ao limpar para evitar que girem livremente.</li>
+              <li>Evite encostar nos contatos dourados das memorias e placas.</li>
+            </ul>
+          </article>
+
+          <aside class="video-slot">
+            <span>Espaco para videoaula</span>
+            <p>Futuramente, cole aqui um video explicando a limpeza interna do gabinete.</p>
+          </aside>
+        </div>
+
+        <form class="activity" data-unit="3">
+          <h3>Atividade final da unidade</h3>
+          <p>Por que e recomendado segurar as ventoinhas durante a limpeza?</p>
+          <label><input type="radio" name="u3" value="wrong"> Para quebrar a helice e trocar depois.</label>
+          <label><input type="radio" name="u3" value="correct"> Para evitar giro excessivo e possiveis danos.</label>
+          <label><input type="radio" name="u3" value="wrong"> Para ligar o computador mais rapido.</label>
+          <button type="submit">Concluir atividade</button>
+          <strong class="feedback" aria-live="polite"></strong>
+        </form>
+      </section>
+
+      <section class="unit section" id="unidade-4" data-module="4">
+        <div class="lock-message" aria-live="polite"></div>
+        <div class="unit-heading">
+          <div>
+            <span class="unit-number">UNIDADE 4</span>
+            <h2>Manutencao preventiva</h2>
+          </div>
+          <span class="unit-time">Leitura curta</span>
+        </div>
+
+        <div class="learning-layout">
+          <article>
+            <h3>Como prevenir problemas</h3>
+            <p>
+              Manutencao preventiva e o conjunto de cuidados feitos antes de o computador apresentar defeitos.
+              Ela ajuda na vida util do equipamento e evita perda de desempenho.
+            </p>
+            <ul>
+              <li>Mantenha o computador em local ventilado e longe de poeira excessiva.</li>
+              <li>Verifique cabos, conectores e organizacao interna periodicamente.</li>
+              <li>Atualize sistema e programas com cuidado.</li>
+              <li>Faca backup dos arquivos importantes.</li>
+            </ul>
+          </article>
+
+          <aside class="video-slot">
+            <span>Espaco para videoaula</span>
+            <p>Futuramente, cole aqui um video sobre rotina de manutencao preventiva.</p>
+          </aside>
+        </div>
+
+        <form class="activity" data-unit="4">
+          <h3>Atividade final da unidade</h3>
+          <p>Qual acao faz parte da manutencao preventiva?</p>
+          <label><input type="radio" name="u4" value="wrong"> Esperar o computador parar de ligar para cuidar dele.</label>
+          <label><input type="radio" name="u4" value="wrong"> Bloquear a saida de ar para nao entrar poeira.</label>
+          <label><input type="radio" name="u4" value="correct"> Fazer backup e manter o equipamento limpo e ventilado.</label>
+          <button type="submit">Concluir atividade</button>
+          <strong class="feedback" aria-live="polite"></strong>
+        </form>
+      </section>
+
+      <section class="unit section final-unit" id="unidade-5" data-module="5">
+        <div class="lock-message" aria-live="polite"></div>
+        <div class="unit-heading">
+          <div>
+            <span class="unit-number">UNIDADE 5</span>
+            <h2>Avaliacao final do curso</h2>
+          </div>
+          <span class="unit-time">4 questoes</span>
+        </div>
+
+        <p>
+          Responda a avaliacao final. Ao atingir a pontuacao minima, o certificado sera liberado.
+        </p>
+
+        <form class="final-test" id="finalTest">
+          <fieldset>
+            <legend>1. O que deve ser feito antes de limpar internamente um computador?</legend>
+            <label><input type="radio" name="q1" value="correct"> Desligar e retirar da tomada.</label>
+            <label><input type="radio" name="q1" value="wrong"> Abrir com o computador ligado.</label>
+            <label><input type="radio" name="q1" value="wrong"> Jogar agua no gabinete.</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>2. Qual item ajuda a limpar poeira de locais pequenos?</legend>
+            <label><input type="radio" name="q2" value="wrong"> Martelo.</label>
+            <label><input type="radio" name="q2" value="correct"> Pincel macio e seco.</label>
+            <label><input type="radio" name="q2" value="wrong"> Cola liquida.</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>3. Qual cuidado ajuda a evitar superaquecimento?</legend>
+            <label><input type="radio" name="q3" value="correct"> Manter saidas de ar livres e o gabinete limpo.</label>
+            <label><input type="radio" name="q3" value="wrong"> Cobrir todas as aberturas do gabinete.</label>
+            <label><input type="radio" name="q3" value="wrong"> Usar o computador sobre tecido grosso sempre.</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>4. O que e manutencao preventiva?</legend>
+            <label><input type="radio" name="q4" value="wrong"> Consertar apenas depois que tudo quebra.</label>
+            <label><input type="radio" name="q4" value="correct"> Cuidar do equipamento para reduzir problemas futuros.</label>
+            <label><input type="radio" name="q4" value="wrong"> Remover todos os programas do computador.</label>
+          </fieldset>
+
+          <button type="submit">Enviar avaliacao</button>
+          <strong class="feedback" id="testFeedback" aria-live="polite"></strong>
+        </form>
+      </section>
+
+      <section class="section certificate-section" id="certificado">
+        <div class="certificate-actions">
+          <div>
+            <p class="eyebrow">Conclusao</p>
+            <h2>Certificado do curso</h2>
+            <p>O certificado aparece quando a avaliacao final for concluida com pelo menos 3 acertos.</p>
+          </div>
+          <button type="button" id="printCertificate" disabled>Imprimir certificado</button>
+        </div>
+
+        <article class="certificate locked" id="certificate">
+          <div class="certificate-frame">
+            <div class="certificate-header">
+              <div class="certificate-brand">
+                <span class="certificate-mark">FM</span>
+                <div>
+                  <strong>Falha na Matrix</strong>
+                  <small>Formacao gratuita em tecnologia</small>
+                </div>
+              </div>
+              <span class="certificate-code">FM-LMC-2026</span>
+            </div>
+
+            <div class="certificate-body">
+              <p class="certificate-label">Certificado de Conclusao</p>
+              <p class="certificate-kicker">Certificamos que</p>
+              <h3 id="certificateName">Nome do aluno</h3>
+              <p class="certificate-text">
+                concluiu com aproveitamento o curso gratuito
+                <strong>Limpeza e Manutencao de Computadores</strong>,
+                cumprindo as unidades, atividades e avaliacao final propostas.
+              </p>
+            </div>
+
+            <div class="certificate-details">
+              <span>Data de conclusao <strong id="certificateDate">--/--/----</strong></span>
+              <span>Curso <strong>Limpeza e Manutencao de Computadores</strong></span>
+              <span>Emissao <strong>Digital</strong></span>
+            </div>
+
+            <div class="certificate-footer">
+              <div class="signature">
+                <span></span>
+                <strong>Falha na Matrix</strong>
+                <small>Equipe responsavel</small>
+              </div>
+              <div class="seal" aria-label="Selo de conclusao">
+                <strong>FM</strong>
+                <small>Concluido</small>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <footer class="footer">
+        <p>Curso criado pela equipe Falha na Matrix.</p>
+      </footer>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
